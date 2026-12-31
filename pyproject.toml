@@ -12,7 +12,7 @@ python = "^3.10"
 requests = ">=2.34.2"
 typer = "*"
 urllib3 = ">=2.8.1"
-pygments = ">=2.21.0"
+pygments = ">=2.21.1"
 
 [tool.poetry.dev-dependencies]
 pytest = "^9.2.0"
